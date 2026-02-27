@@ -13,3 +13,41 @@
 
 1771002280 c:\users\lenovo yoga\desktop\cours\langage c\projets\ebank\ebank.h
 
+1771062149 source:c:\users\hp\desktop\diti3\langage c\mini_projet\ebank\ebank.c
+	"headers.h"
+
+1771062149 c:\users\hp\desktop\diti3\langage c\mini_projet\ebank\headers.h
+	"ebank.h"
+	<time.h>
+	<stdio.h>
+	<string.h>
+
+1771064300 c:\users\hp\desktop\diti3\langage c\mini_projet\ebank\ebank.h
+
+1771062149 source:c:\users\hp\desktop\diti3\langage c\mini_projet\ebank\main.c
+	"headers.h"
+
+1772231400 source:c:\users\hp\desktop\diti3\langage c\ebank\ebank.c
+	"headers.h"
+
+1772191724 c:\users\hp\desktop\diti3\langage c\ebank\headers.h
+	"ebank.h"
+	<time.h>
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"pdfgen.h"
+
+1772231246 c:\users\hp\desktop\diti3\langage c\ebank\ebank.h
+
+1771787097 source:c:\users\hp\desktop\diti3\langage c\ebank\customers.c
+
+1772198317 source:c:\users\hp\desktop\diti3\langage c\ebank\main.c
+	"headers.h"
+
+1772068070 c:\users\hp\desktop\diti3\langage c\ebank\pdfgen\pdfgen.h
+	<stdint.h>
+	<stdio.h>
+	"pdfgen.h"
+
